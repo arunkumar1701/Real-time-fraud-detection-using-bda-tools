@@ -1,0 +1,45 @@
+# Logs
+*.log
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Environment secrets
+.env
+*.env.*
+
+# Docker volumes
+data/
+
+# Compiled / binary model files
+*.pkl
+*.pickle
+
+# SSL certs
+ssl/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# psycopg2 wheel (not needed for code review)
+psycopg2_wheel/
+
+# Large generated files
+executor_error_new.log
+spark_runtime.log
+worker.log
