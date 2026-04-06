@@ -502,7 +502,3 @@ This project is intended for academic and educational use as part of a Big Data 
 
 ---
 
-## 👤 Author
-
-**Arun Kumar Kokkanti**  
-GitHub: [@arunkumar1701](https://github.com/arunkumar1701)
